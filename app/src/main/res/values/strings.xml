@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CarteDeVisite</string>
+    <string name="nomComplet">KOFFI YANN</string>
+    <string name="titre"> BIG BUSINESS MAN</string>
+    <string name="numeroTelephone">+225 0711093926</string>
+    <string name="lien">www.BIGN.ci</string>
+    <string name="email">BIGN@ci.com</string>
+</resources>
